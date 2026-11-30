@@ -1,0 +1,9 @@
+[package]
+name = "xr6-pq-zkpoe-core"
+version = "0.1.0-alpha"
+edition = "2021"
+license = "Apache-2.0"
+description = "Post-Quantum ZK-PoE and SIMD Eco-Compute Core Engine"
+
+[dependencies]
+sha2 = "0.10"
