@@ -1,1 +1,1 @@
-xr6-pq-zkpoe architecture specifications
+XR6 PQ ZKPoE architecture specification
